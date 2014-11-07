@@ -91,6 +91,7 @@ The choices and functionality for the xml configuration file of ouroboros is qui
 We will go through each tab in the router step-by-step to layout what we have done to convert the functionality of that window into our xml for a real world example of how our xml covers all cases for a given device.
 
 Each tab has been broken down into its respective group:
+
 [Base Station](#base-station-tab)
 
 [Internet](#internet-tab)
