@@ -105,7 +105,7 @@ Each tab has been broken down into its respective group:
 
 #### Base Station Tab
 **Screenshot**
-![Base Station](https://github.com/TeamCobra/ouroboros/tree/master/docs/images/1_base_station.png)
+![Base Station](https://github.com/TeamCobra/ouroboros/blob/master/docs/images/1_base_station.png)
 
 **Code**
 ```xml
@@ -178,7 +178,7 @@ Each tab has been broken down into its respective group:
 
 #### Internet Tab
 **Screenshot**
-![Base Station](https://github.com/TeamCobra/ouroboros/tree/master/docs/images/2_internet.png)
+![Base Station](https://github.com/TeamCobra/ouroboros/blob/master/docs/images/2_internet.png)
 
 **Code**
 ```xml
@@ -281,7 +281,7 @@ Each tab has been broken down into its respective group:
 
 #### Wireless Tab
 **Screenshot**
-![Base Station](https://github.com/TeamCobra/ouroboros/tree/master/docs/images/3_wireless.png)
+![Base Station](https://github.com/TeamCobra/ouroboros/blob/master/docs/images/3_wireless.png)
 
 **Code**
 ```xml
@@ -358,7 +358,7 @@ Each tab has been broken down into its respective group:
 
 #### Network Tab
 **Screenshot**
-![Base Station](https://github.com/TeamCobra/ouroboros/tree/master/docs/images/4_network.png)
+![Base Station](https://github.com/TeamCobra/ouroboros/blob/master/docs/images/4_network.png)
 
 **Code**
 ```xml
@@ -428,7 +428,7 @@ Each tab has been broken down into its respective group:
 
 #### Disks Tab
 **Screenshot**
-![Base Station](https://github.com/TeamCobra/ouroboros/tree/master/docs/images/5_disks.png)
+![Base Station](https://github.com/TeamCobra/ouroboros/blob/master/docs/images/5_disks.png)
 
 **Code**
 ```xml
