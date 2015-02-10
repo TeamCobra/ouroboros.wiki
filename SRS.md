@@ -12,16 +12,7 @@
 ##### [Operating Environment][11]
 ##### [Design and Implementation Constraints][12]
 ##### [User Documentation][13]
-[1]:
-[2]:https://github.com/TeamCobra/ouroboros/wiki/SRS#purpose
-[3]:
-[3]:
-[3]:
-[3]:
-[3]:
-[3]:
-[3]:
-[3]:
+
 ## Introduction
 ### Purpose
 ### Document Conventions
@@ -59,3 +50,17 @@
 ## Appendix B: Analysis Models
 
 ## Appendix C: Issues List
+
+[1]:
+[2]:https://github.com/TeamCobra/ouroboros/wiki/SRS#purpose
+[3]:
+[4]:
+[5]:
+[6]:
+[7]:
+[8]:
+[9]:
+[10]:
+[11]:
+[12]:
+[13]:
