@@ -1,5 +1,5 @@
 ## Table of Contents
-#### [Introduction][1]
+   #### [Introduction][1]
 ##### [Purpose][2]
 ##### [Document Conventions][3]
 ##### [Intended Audience and Reading Suggestion][4]
