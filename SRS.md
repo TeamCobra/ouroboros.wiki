@@ -1,5 +1,5 @@
 ## Table of Contents
-[Introduction][1]
+[Purpose][1]
 [1]:https://github.com/TeamCobra/ouroboros/wiki/SRS#purpose
 ## Introduction
 ### Purpose
