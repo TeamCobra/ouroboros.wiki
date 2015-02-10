@@ -51,16 +51,17 @@
 
 ## Appendix C: Issues List
 
-[1]:
+
+[1]:https://github.com/TeamCobra/ouroboros/wiki/SRS#introduction
 [2]:https://github.com/TeamCobra/ouroboros/wiki/SRS#purpose
-[3]:
-[4]:
-[5]:
-[6]:
-[7]:
-[8]:
-[9]:
-[10]:
-[11]:
-[12]:
-[13]:
+[3]:https://github.com/TeamCobra/ouroboros/wiki/SRS#document-conventions
+[4]:https://github.com/TeamCobra/ouroboros/wiki/SRS#intended-audience-and-reading-suggestion
+[5]:https://github.com/TeamCobra/ouroboros/wiki/SRS#project-scope
+[6]:https://github.com/TeamCobra/ouroboros/wiki/SRS#references
+[7]:https://github.com/TeamCobra/ouroboros/wiki/SRS#overall-description
+[8]:https://github.com/TeamCobra/ouroboros/wiki/SRS#product-perspective
+[9]:https://github.com/TeamCobra/ouroboros/wiki/SRS#product-features
+[10]:https://github.com/TeamCobra/ouroboros/wiki/SRS#user-classes-and-characteristics
+[11]:https://github.com/TeamCobra/ouroboros/wiki/SRS#operating-environment
+[12]:https://github.com/TeamCobra/ouroboros/wiki/SRS#design-and-implementation-constraints
+[13]:https://github.com/TeamCobra/ouroboros/wiki/SRS#user-documentation
