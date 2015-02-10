@@ -1,6 +1,27 @@
 ## Table of Contents
-#### [Purpose][1]
-[1]:https://github.com/TeamCobra/ouroboros/wiki/SRS#purpose
+#### [Introduction][1]
+##### [Purpose][2]
+##### [Document Conventions][3]
+##### [Intended Audience and Reading Suggestion][4]
+##### [Project Scope][5]
+##### [References][6]
+#### [Overall Description][7]
+##### [Product Perspective][8]
+##### [Product Features][9]
+##### [User Classes and Characteristics][10]
+##### [Operating Environment][11]
+##### [Design and Implementation Constraints][12]
+##### [User Documentation][13]
+[1]:
+[2]:https://github.com/TeamCobra/ouroboros/wiki/SRS#purpose
+[3]:
+[3]:
+[3]:
+[3]:
+[3]:
+[3]:
+[3]:
+[3]:
 ## Introduction
 ### Purpose
 ### Document Conventions
