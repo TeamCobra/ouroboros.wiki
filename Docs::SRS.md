@@ -56,10 +56,8 @@ A sample configuration file will be provided, along with the generated code from
 The overall goal of this project is to provide developers a platform they can use to facilitate and speed up testing of Linux embedded devices through the use of configuration files and code generation. See the Vision and Scope document for more details.
 
 ### References
-Title | Corresponding File
----|---
-Vision and Scope Document | Vision and Scope
-User Classes and Characteristics | User Classes and Characteristics
+[Vision and Scope Document][]
+User Classes and Characteristics
 
 ## Overall Description
 ### Product Perspective
@@ -192,3 +190,5 @@ See the Use Cases document for full description of use case, associated stereoty
 [27]:https://github.com/TeamCobra/ouroboros/wiki/Docs::SRS#appendix-a-glossary
 [28]:https://github.com/TeamCobra/ouroboros/wiki/Docs::SRS#appendix-b-analysis-models
 [29]:https://github.com/TeamCobra/ouroboros/wiki/Docs::SRS#appendix-c-issues-list
+
+[Vision and Scope Document][]: https://github.com/TeamCobra/ouroboros/wiki/Docs::Vision-and-Scope
