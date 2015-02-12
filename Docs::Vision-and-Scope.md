@@ -71,8 +71,8 @@ The code generation component of the system may be written in Ruby.
 ### Scope of Initial Release
 The initial release will take place --- of December. The following aspects of the system will be release at this time:
 
-1.XML Schema defined for configuration file.
-2.Basic code generation tool that supports reading in an XML description file that conforms to the specified XML Schema. The code generation tool will support:
+1. XML Schema defined for configuration file.
+2. Basic code generation tool that supports reading in an XML description file that conforms to the specified XML Schema. The code generation tool will support:
   a. Creating code for a simple custom Mongoose server for an embedded device
   b. Generate code to provide REST API so that users can have limited interact with the device
   c. Generate code to provide HTML pages that the mongoose server will serve
