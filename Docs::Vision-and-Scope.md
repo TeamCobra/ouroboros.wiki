@@ -94,6 +94,7 @@ The system will not supply a utility to generate configuration files. In additio
 ## Business Context
 ### Stakeholder Profiles
 Stakeholder | Major Value | Attitudes | Major Interests | Constraints
+---|---|---|---|---
 Project Sponsor (Harris) | Wants to optimize the time it's engineers spend prototyping. | Optimistic about how Ouroboros could reduce time doing manual programming of servers, and looking forward to using system to further automate other processes. | Fast prototyping in order to test hardware radios faster, and thus reduce development costs and reduce time to market. | 
 Software Developers (at Harris) | Actual engineers prototyping Harris hardware. | (What would this be?) | (Not sure, since we haven't talked to any developers other than Nate... could we base this off Nate?) | 
 Rochester Institute of Technology | | | |
