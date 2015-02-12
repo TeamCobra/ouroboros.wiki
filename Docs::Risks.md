@@ -1,1 +1,15 @@
-Risks go here
+- No devops experience for setting up tests
+- Callback registering not planned until last minute, ends up being more difficult than thought
+- Find more bugs with the underlying libraries that we’re using
+- Docked points for fashion (presentation)
+- We don’t look at the documentation again until the last week.
+- Not being able to find CDs for the final submission.
+- Delegation of team responsibilities (what happens if one of us drops?)
+- Adding enumeration for XML could be more complicated than we thought
+- Are we forgetting any requirements? (e.g. complex types).
+- How powerful/limited is our XML schema representation with regards with Schemas? E.g. have a base custom class that can be reused like an interface.
+- Start preparing for presentation too late
+- Start writing templates and documentation too late
+- Lack of weekly planning/ following workflow
+- Come up with a plan: Tues review, Thurs Assign + plan, Sun checkin.
+- Lack of updating team time sheet
