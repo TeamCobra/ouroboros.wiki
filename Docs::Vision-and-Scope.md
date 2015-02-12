@@ -59,7 +59,7 @@ Ouroboros will provide a platform to customize the Mongoose server to expose fun
 2. Ouroboros will use the provided configuration file to generate code that can be compiled and run in an embedded system that can run a Mongoose web server.
 3. Ouroboros will, in addition to generating an embedded server, also generate a Web UI using HTML and CSS that can be accessed  via a web browser in order to manage the configured parameters in the embedded device.
 4. Ouroboros will provide a REST API through the compiled embedded server that can be used to modify the state of the device, including changing parameters and running functions specified in the configuration file. 
-5. Ouroboros will provide a C API with the compiled embedded server that can be used by 3rd party software run on the embedded device to modify server parameters and register and execute functions described by the configuration file given to the platform for server creation.
+5. Ouroboros will provide a C++ API with the compiled embedded server that can be used by 3rd party software run on the embedded device to modify server parameters and register and execute functions described by the configuration file given to the platform for server creation.
 6. Ouroboros will provide a callback mechanism for its C and REST APIs in order to allow for 3rd party software to respond to server state changes.
 
 ### Assumptions and Dependencies
