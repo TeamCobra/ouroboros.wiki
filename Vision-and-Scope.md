@@ -1,5 +1,4 @@
 # Vision and Scope
-## Table of Contents
 **[Business Requirements][1]**
   - [Background][2]
   - [Business Opportunity][3]
