@@ -5,6 +5,7 @@
   - [Intended Audience and Reading Suggestion][4]
   - [Project Scope][5]
   - [References][6]
+
 **[Overall Description][7]**
   - [Product Perspective][8]
   - [Product Features][9]
@@ -13,20 +14,27 @@
   - [Design and Implementation Constraints][12]
   - [User Documentation][13]
   - [Assumptions and Dependencies][14]
+
 **[System Features][15]
+
 **[External Interface Requirements][16]
   - [User Interfaces][17]
   - [Hardware Interfaces][18]
   - [Software Interfaces][19]
   - [Communications Interfaces][20]
+
 **[Other Nonfunctional Requirements][21]
   - [Performance Requirements][22]
   - [Safety Requirements][23]
   - [Security Requirements][24]
   - [Software Quality Attributes][25]
+
 **[Other Requirements][26]
+
 **[Appendix A: Glossary][27]
+
 **[Appendix B: Analysis Models][28]
+
 **[Appendix C: Issues List][29]
 
 
@@ -181,6 +189,6 @@ See the Use Cases document for full description of use case, associated stereoty
 [24]:https://github.com/TeamCobra/ouroboros/wiki/SRS#security-requirements
 [25]:https://github.com/TeamCobra/ouroboros/wiki/SRS#software-quality-attributes
 [26]:https://github.com/TeamCobra/ouroboros/wiki/SRS#other-requirements
-[27]:https://github.com/TeamCobra/ouroboros/wiki/SRS#appendix-A:-glossary
-[28]:https://github.com/TeamCobra/ouroboros/wiki/SRS#appendix-B:-analysis-models
-[29]:https://github.com/TeamCobra/ouroboros/wiki/SRS#appendix-C:-issues-list
+[27]:https://github.com/TeamCobra/ouroboros/wiki/SRS#appendix-a-glossary
+[28]:https://github.com/TeamCobra/ouroboros/wiki/SRS#appendix-b-analysis-models
+[29]:https://github.com/TeamCobra/ouroboros/wiki/SRS#appendix-c-issues-list
