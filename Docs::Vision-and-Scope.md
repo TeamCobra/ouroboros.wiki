@@ -73,17 +73,17 @@ The initial release will take place --- of December. The following aspects of th
 
 1. XML Schema defined for configuration file.
 2. Basic code generation tool that supports reading in an XML description file that conforms to the specified XML Schema. The code generation tool will support:
-  a. Creating code for a simple custom Mongoose server for an embedded device
-  b. Generate code to provide REST API so that users can have limited interact with the device
-  c. Generate code to provide HTML pages that the mongoose server will serve
+  * Creating code for a simple custom Mongoose server for an embedded device
+  * Generate code to provide REST API so that users can have limited interact with the device
+  * Generate code to provide HTML pages that the mongoose server will serve
 
 ### Scope of Subsequent Releases
 The second and final release will take place on May 2015.
 1. Code generation tool will be used to:
-  a. Interact with and connect with the Mongoose server on an embedded device
-  b. Generate code to expose a C++ API for developers to easily hook components of the device with the Mongoose server.
-  c. Generate code to allow for custom functions to be handle through requests
-  d. Allow for callback to be accessed via both the C++ and REST APIs.
+  * Interact with and connect with the Mongoose server on an embedded device
+  * Generate code to expose a C++ API for developers to easily hook components of the device with the Mongoose server.
+  * Generate code to allow for custom functions to be handle through requests
+  * Allow for callback to be accessed via both the C++ and REST APIs.
 2. Create and provide access to CSS files to style the generated HTML pages.
 3. The code generation tool will provide input validation for users so that users will not be able to send bad data as parameters to the device
 4. The code generation tool will auto-generate documentation for the code that it also generated
