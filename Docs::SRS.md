@@ -191,4 +191,4 @@ See the Use Cases document for full description of use case, associated stereoty
 [28]:https://github.com/TeamCobra/ouroboros/wiki/Docs::SRS#appendix-b-analysis-models
 [29]:https://github.com/TeamCobra/ouroboros/wiki/Docs::SRS#appendix-c-issues-list
 
-[Vision and Scope Document][]: https://github.com/TeamCobra/ouroboros/wiki/Docs::Vision-and-Scope
+[Vision and Scope Document]: https://github.com/TeamCobra/ouroboros/wiki/Docs::Vision-and-Scope
