@@ -1,9 +1,10 @@
 # Steps For Installation
 ## Pulling down the repository & dependencies
 1. `git clone https://github.com/TeamCobra/ouroboros.git`
-2. `cd ouroboros`
-3. `git submodule init`
-4. `git submodule update`
+2. `git checkout development`
+3. `cd ouroboros`
+4. `git submodule init`
+5. `git submodule update`
  
 ## Build the project to run with an xml file:
 1. `cd src/`
