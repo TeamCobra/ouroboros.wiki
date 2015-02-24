@@ -27,3 +27,4 @@
 
 ### Notes/Issues
 - If you are using linux(known to be a problem on ubuntu), there may be a problem installing the nokogiri gem on your system. A good fix can be found [here](http://www.nokogiri.org/tutorials/installing_nokogiri.html).
+- For now, you'll want to make sure you have autoreconf installed for setting up the make file. On OS X you should be set to go, for ubuntu/linux you can go [here](http://askubuntu.com/questions/265471/autoreconf-not-found-error-during-making-qemu-1-4-0). Once installed, run `autoreconf` before `make` in the first section. This is a bug and we are working to resolve it soon.
