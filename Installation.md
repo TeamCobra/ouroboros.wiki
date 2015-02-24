@@ -1,10 +1,10 @@
 # Steps For Installation
-## How to build the project to run with the default xml file:
+## Build the project to run with an xml file:
 1. `cd src/`
-2. `ruby generator.rb`
+2. `ruby generator.rb #XML file is named 'serverconfig.xml'`
 3. `cd ../`
 4. `cp target/device_tree.cpp src/server`
-5. `./configure`
+5. `./configure #details of cross-compiler can be specified here`
 6. `make`
 7. `cd src/server`
 8. `./ouroboros_server`
