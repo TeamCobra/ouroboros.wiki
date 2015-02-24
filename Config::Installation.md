@@ -23,3 +23,7 @@
 1. `cd src/server/plugin`
 2. `rm -f libtest.so`
 3. `make`
+
+
+### Notes/Issues
+- If you are using linux(known to be a problem on ubuntu), there may be a problem installing the nokogiri gem on your system. A good fix can be found [here](http://www.nokogiri.org/tutorials/installing_nokogiri.html).
