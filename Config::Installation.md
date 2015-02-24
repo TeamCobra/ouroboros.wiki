@@ -5,6 +5,8 @@
 3. `cd ouroboros`
 4. `git submodule init`
 5. `git submodule update`
+6. `gem install nokogiri`
+7. `gem install rgen`
  
 ## Build the project to run with an xml file:
 1. `cd src/`
