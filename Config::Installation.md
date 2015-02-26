@@ -1,16 +1,14 @@
 # Steps For Installation
 ## Pulling down the repository & dependencies
-1. `git clone https://github.com/TeamCobra/ouroboros.git`
+1. `git clone --recursive https://github.com/TeamCobra/ouroboros.git`
 2. `git checkout development`
 3. `cd ouroboros`
-4. `git submodule init`
-5. `git submodule update`
-6. `gem install nokogiri`
-7. `gem install rgen`
+4. `gem install nokogiri`
+5. `gem install rgen`
  
 ## Build the project to run with an xml file:
 1. `cd src/`
-2. `ruby generator.rb #XML file is named 'serverconfig.xml'`
+2. `ruby generator.rb serverconfig.xml #XML file example is named 'serverconfig.xml'`
 3. `cd ../`
 4. `cp target/device_tree.cpp src/server`
 5. `./configure #details of cross-compiler can be specified here`
