@@ -3,9 +3,8 @@
 1. `git clone --recursive https://github.com/TeamCobra/ouroboros.git`
 2. `cd ouroboros`
 3. `git checkout development`
-4. `cd ouroboros`
-5. `gem install nokogiri`
-6. `gem install rgen`
+4. `gem install nokogiri`
+5. `gem install rgen`
  
 ## Build the project to run with an xml file:
 1. `cd src/`
