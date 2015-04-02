@@ -18,10 +18,12 @@
 8. `./ouroboros_server`
 
 
-## Playing with an example plugin:
+## Playing with a few example plugin:
 1. `cd src/server/plugin`
-2. `rm -f libtest.so`
+2. `make clean`
 3. `make`
+4. `cd ../`
+5. `./ouroboros_server`
 
 
 ### Notes/Issues
