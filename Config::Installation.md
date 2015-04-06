@@ -5,6 +5,7 @@
 3. `git checkout development`
 4. `gem install nokogiri`
 5. `gem install rgen`
+
 Some of the sample plugins require the embedded python libraries, bundled in some distributions as python-dev.
  
 ## Build the project to run with an xml file:
@@ -22,6 +23,7 @@ Some of the sample plugins require the embedded python libraries, bundled in som
 1. `autoreconf -fi` from project top directory
 2. `./configure #CFLAGS and other variables can be configured here`
 3. `make check`
+
 Output will be found in `src/test/*.log files.
 
 ## Playing with a few example plugin:
