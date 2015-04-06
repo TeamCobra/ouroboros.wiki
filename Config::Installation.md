@@ -11,12 +11,17 @@
 2. `ruby generator.rb serverconfig.xml #XML file example is named 'serverconfig.xml'`
 3. `cd ../`
 4. `cp target/device_tree.cpp src/server`
-5. `autoreconf --force --install`
+5. `autoreconf -fi`
 5. `./configure #details of cross-compiler can be specified here`
 6. `make`
 7. `cd src/server`
 8. `./ouroboros_server`
 
+## Execute testing suite:
+1. `autoreconf -fi` from project top directory
+2. `./configure #CFLAGS and other variables can be configured here`
+3. `make check`
+Output will be found in `src/test/*.log files.
 
 ## Playing with a few example plugin:
 1. `cd src/server/plugin`
