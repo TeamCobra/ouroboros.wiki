@@ -5,6 +5,7 @@
 3. `git checkout development`
 4. `gem install nokogiri`
 5. `gem install rgen`
+Some of the sample plugins require the embedded python libraries, bundled in some distributions as python-dev.
  
 ## Build the project to run with an xml file:
 1. `cd src/`
