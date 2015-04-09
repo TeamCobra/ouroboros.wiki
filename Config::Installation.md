@@ -12,8 +12,7 @@ Some of the sample plugins require the embedded python libraries, bundled in som
 1. `cd src/`
 2. `ruby generator.rb serverconfig.xml #XML file example is named 'serverconfig.xml'`
 3. `cd ../`
-4. `cp target/device_tree.cpp src/server`
-5. `autoreconf -fi`
+4. `autoreconf -fi`
 5. `./configure #details of cross-compiler can be specified here`
 6. `make`
 7. `cd src/server`
