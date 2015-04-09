@@ -26,6 +26,7 @@ Some of the sample plugins require the embedded python libraries, bundled in som
 Output will be found in `src/test/*.log files.
 
 ## Playing with a few example plugin:
+As a reminder, some of the sample plugins require the embedded python libraries, bundled in some distributions as python-dev.
 1. `cd src/server/plugin`
 2. `make clean`
 3. `make`
