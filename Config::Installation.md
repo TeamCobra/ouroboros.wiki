@@ -10,12 +10,12 @@ Some of the sample plugins require the embedded python libraries, bundled in som
  
 ## Build the project to run with an xml file:
 1. `cd src/`
-2. `ruby generator.rb serverconfig.xml #XML file example is named 'serverconfig.xml'`
+2. `./ourobros_generator serverconfig.xml #XML file example is named 'serverconfig.xml'`
 3. `cd ../`
 4. `autoreconf -fi`
 5. `./configure #details of cross-compiler can be specified here`
 6. `make`
-7. `cd src/server`
+7. `cd src/ouroboros`
 8. `./ouroboros_server`
 
 ## Execute testing suite:
@@ -28,7 +28,7 @@ Output will be found in `src/test/*.log files.
 ## Playing with a few example plugin:
 As a reminder, some of the sample plugins require the embedded python libraries, bundled in some distributions as python-dev.
 
-1. `cd src/server/plugin`
+1. `cd src/ouroboros/plugin`
 2. `make clean`
 3. `make`
 4. `cd ../`
@@ -36,5 +36,5 @@ As a reminder, some of the sample plugins require the embedded python libraries,
 
 
 ### Notes/Issues
-- If you are using linux(known to be a problem on ubuntu), there may be a problem installing the nokogiri gem on your system. A good fix can be found [here](http://www.nokogiri.org/tutorials/installing_nokogiri.html).
-- For now, you'll want to make sure you have autoreconf installed for setting up the make file. On OS X you should be set to go, for ubuntu/linux you can go [here](http://askubuntu.com/questions/265471/autoreconf-not-found-error-during-making-qemu-1-4-0). Once installed, run `autoreconf` before `make` in the first section. This is a bug and we are working to resolve it soon.
+- If you are using Linux(known to be a problem on Ubuntu), there may be a problem installing the nokogiri gem on your system. A good fix can be found [here](http://www.nokogiri.org/tutorials/installing_nokogiri.html).
+- For now, you'll want to make sure you have autoreconf installed for setting up the make file. On OS X you should be set to go, for Ubuntu/Linux you can go [here](http://askubuntu.com/questions/265471/autoreconf-not-found-error-during-making-qemu-1-4-0). Once installed, run `autoreconf` before `make` in the first section. This is a bug and we are working to resolve it soon.
