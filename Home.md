@@ -1,4 +1,4 @@
 Welcome to the Ouroboros wiki!
 =========
 
-Ouroboros provides a platform to customize the Mongoose server to expose functionality specific to an embedded device for which a configuration file given to the platform was written. The generation part of Ouroboros will be cross-platform, and the generated server software package should be runnable. The base business motivation of this system is to increase engineer efficiency by automating what is currently a manual process.
+Ouroboros provides a platform to generate custom web servers based on the Mongoose embedded server that expose functionality detailed in a configuration file. Ouroboros takes in an XML configuration file, outputs C++ code, which can then be compiled into a custom Ouroboros server. The generation portion of Ouroboros will be cross-platform, and the generated server software package should be runnable. The base business motivation of this system is to increase engineer efficiency by automating what is currently a manual process for developing custom servers for prototyping purposes.
