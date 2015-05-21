@@ -13,27 +13,29 @@ Some of the sample plugins require the embedded python libraries, bundled in som
 2. `./ourobros_generator serverconfig.xml #XML file example is named 'serverconfig.xml'`
 3. `cd ../`
 4. `autoreconf -fi`
-5. `./configure #details of cross-compiler can be specified here`
-6. `make`
-7. `cd src/ouroboros`
-8. `./ouroboros_server`
+5. `cd build`
+6. `../configure #details of cross-compiler can be specified here`
+7. `make`
+8. `cd src/ouroboros`
+9. `./ouroboros_server`
 
 ## Execute testing suite:
-1. `autoreconf -fi` from project top directory
-2. `./configure #CFLAGS and other variables can be configured here`
+1. `autoreconf -fi` from project top directory if it hasn't been done before (or if there are errors)
+2. `../configure` CFLAGS and other variables can be configured here
 3. `make check`
 
 Output will be found in `src/test/*.log files.
 
 ## Playing with a few example plugin:
-As a reminder, some of the sample plugins require the embedded python libraries, bundled in some distributions as python-dev.
+As a reminder, some of the sample plugins require the embedded python libraries, bundled in some distributions as python-dev. These are included in the `src/ouroboros/plugin` directory and the binaries need to be copied to a `plugin` folder in the same directory as the binary (or at least in the same directory from which the binary is run).
 
 1. `cd src/ouroboros/plugin`
 2. `make clean`
 3. `make`
-4. `cd ../`
-5. `./ouroboros_server`
-
+4. `cd ../../../build/src/ouroboros`
+5. `mkdir -p plugin`
+6. `cp ../../../src/ouroboros/plugin/*.plugin ./`
+7. `./ouroboros_server`
 
 ### Notes/Issues
 - If you are using Linux(known to be a problem on Ubuntu), there may be a problem installing the nokogiri gem on your system. A good fix can be found [here](http://www.nokogiri.org/tutorials/installing_nokogiri.html).
