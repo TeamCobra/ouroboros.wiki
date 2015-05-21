@@ -11,7 +11,7 @@ Some of the sample plugins require the embedded python libraries, bundled in som
  
 ## Build the project to run with an xml file:
 1. `cd src/`
-2. `./ourobros_generator serverconfig.xml #XML file example is named 'serverconfig.xml'`
+2. `./ouroboros_generator serverconfig.xml` XML file example is named 'serverconfig.xml'
 3. `cd ../`
 4. `autoreconf -fi`
 5. `cd build`
