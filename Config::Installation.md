@@ -2,7 +2,7 @@
 ## Pulling down the repository & dependencies
 1. `git clone --recursive https://github.com/TeamCobra/ouroboros.git`
 2. `cd ouroboros`
-3. `git checkout development`
+3. (optional, only to get the newest code) `git checkout development`
 4. `gem install nokogiri`
 5. `gem install rgen`
 
