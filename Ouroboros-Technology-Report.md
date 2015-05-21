@@ -1,1 +1,1 @@
-Refer to the file in `docs/Final_Tech_Report.pdf` for a more thorough explanation about the system and its design.
+Refer to the file in [`docs/Final_Tech_Report.pdf`](https://github.com/TeamCobra/ouroboros/blob/master/docs/Final_Tech_Report.pdf) for a more thorough explanation about the system and its design.
